@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loop for AI assistants: privacy | simmodlr</title>
+<meta name="description" content="How the Loop plugin for Claude and the Loop desktop extension handle your information.">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+
+<!-- NAV (shared: brand links to the family page) -->
+<nav>
+  <a href="/" class="nav-brand">simmodlr<span>.</span><span class="nav-app">Loop</span></a>
+  <ul class="nav-links">
+    <li><a href="/loop/">Loop</a></li>
+    <li><a href="https://loop.simmodlr.app/" class="nav-btn">Try Loop →</a></li>
+  </ul>
+</nav>
+
+  <section class="features" style="padding-top:8rem">
+    <div class="section-inner">
+      <div class="section-tag">Privacy</div>
+      <h2 class="section-h2">Loop for AI assistants, in plain English.</h2>
+      <p class="section-body">This page covers the <strong>Loop (simmodlr) plugin for Claude</strong> (simmodlr-loop) and the <strong>loop.mcpb desktop extension</strong>, which connect an AI assistant on your computer to Loop. The Loop web app is covered by the <a href="/privacy/">simmodlr privacy page</a>.</p>
+      <p class="section-body"><strong>Data collection.</strong> The plugin and the extension collect no personal data, usage data, analytics or crash reports. simmodlr receives nothing from them.</p>
+      <p class="section-body"><strong>Use and storage.</strong> They run entirely on your computer. They read and write Loop model files (JSON) in one folder, <code>Documents/Loop models</code> by default, or a folder you choose. When a model file is edited in place, the previous version is kept beside it as <code>&lt;file&gt;.bak</code>. Nothing is stored anywhere else. What you ask your assistant, and what the tools return to it, is handled by your AI provider (for Claude, Anthropic) under your agreement with them, not by simmodlr.</p>
+      <p class="section-body"><strong>Network use and sharing.</strong> The plugin makes no network requests. The desktop extension, if its "Check for updates" setting is on, downloads a small public file (<code>loop.simmodlr.app/downloads/version.json</code>) once when it starts, and sends nothing with that request beyond what any web request carries, such as your IP address, seen by our hosting provider. If you ask your assistant to open a model in Loop, your browser opens a loop.simmodlr.app link with the model in the part after <code>#</code>, which browsers do not send to any server; the model only reaches Loop if you choose to save it there while signed in. We share no data with third parties, because we collect none.</p>
+      <p class="section-body"><strong>Retention.</strong> We keep nothing. Your model files stay on your computer until you delete them.</p>
+      <p class="section-body"><strong>Contact.</strong> Questions about this page: <a href="mailto:Simon@simmodlr.app">Simon@simmodlr.app</a>.</p>
+      <p class="section-body">Last updated 16 December 2026.</p>
+    </div>
+  </section>
+
+  <!-- FOOTER (shared) -->
+<footer>
+  <div class="footer-inner">
+    <a href="/" class="footer-brand">simmodlr<span>.</span></a>
+    <ul class="footer-links">
+      <li><a href="/atlas/">Atlas</a></li>
+      <li><a href="/flow/">Flow</a></li>
+      <li><a href="/lens/">Lens</a></li>
+      <li><a href="/loop/">Loop</a></li>
+      <li><a href="/#apps">All apps</a></li>
+      <li><a href="mailto:support@simmodlr.app">Contact</a></li>
+      <li><a href="/privacy/">Privacy</a></li>
+    </ul>
+    <div class="footer-copy">© 2026 simmodlr · simmodlr.app</div>
+  </div>
+  </footer>
+
+<script src="/assets/site.js"></script>
+</body>
+</html>
