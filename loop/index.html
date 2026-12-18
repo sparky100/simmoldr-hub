@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Loop by simmodlr — System Dynamics in Your Browser</title>
-<meta name="description" content="Loop is a browser-based system dynamics tool. Build stock-and-flow models from a description or on the canvas, run them, see which feedback loop drives the behaviour, and share the result as a public simulator.">
+<title>Loop by simmodlr — open source system dynamics you can see inside</title>
+<meta name="description" content="Loop is free, open source system dynamics modelling in your browser. Build models faster, and keep every equation, loop and piece of evidence open to inspect. MIT licensed.">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/site.css">
@@ -15,11 +15,13 @@
 <nav>
   <a href="/" class="nav-brand">simmodlr<span>.</span><span class="nav-app">Loop</span></a>
   <ul class="nav-links">
-    <li><a href="#how">Open workflow</a></li>
-    <li><a href="#features">Capabilities</a></li>
+    <li><a href="#why">Why</a></li>
+    <li><a href="#simple">Build</a></li>
+    <li><a href="#visible">Inspect</a></li>
+    <li><a href="#open-source">Open source</a></li>
     <li><a href="#example">Example</a></li>
-    <li><a href="#share">Share</a></li>
     <li><a href="#faq">FAQ</a></li>
+    <li><a href="https://github.com/sparky100/simmodlr-loop">GitHub</a></li>
     <li><a href="https://loop.simmodlr.app/" class="nav-btn">Try Loop →</a></li>
   </ul>
 </nav>
@@ -29,78 +31,134 @@
   <div class="hero-grid"></div>
   <div class="hero-orb"></div>
   <div class="hero-inner">
-    <div class="hero-badge"><div class="badge-pulse"></div>Loop by simmodlr — system dynamics</div>
-    <h1 class="hero-h1">Find the loop.<br><span class="teal">Then decide.</span></h1>
+    <div class="hero-badge"><div class="badge-pulse"></div>Open source system dynamics · MIT licence · free to use</div>
+    <h1 class="hero-h1">Build the model faster.<br><span class="teal">Keep every equation in view.</span></h1>
     <p class="hero-sub">
-      Loop is a browser-based system dynamics tool. Model the things that
-      build up and drain away, the rates between them and the feedback that
-      connects them. Run it, find the loop that is driving the result, and
-      share what you found as a simulator anyone can use.
+      Loop makes building a system dynamics model simpler, without turning
+      it into a black box. Describe a system or draw it, and every stock,
+      flow, equation, loop and assumption stays open to read, test and
+      question. The code is open too.
     </p>
     <div class="hero-ctas">
       <a href="https://loop.simmodlr.app/" class="btn-primary">Start modelling →</a>
-      <a href="#example" class="btn-ghost">See a worked example</a>
+      <a href="https://github.com/sparky100/simmodlr-loop" class="btn-ghost">Read the source on GitHub</a>
     </div>
-    <p class="hero-note">No install · Simulations run in your browser · loop.simmodlr.app</p>
+    <p class="hero-note">No install · Free to use · Runs in your browser · loop.simmodlr.app</p>
   </div>
 </section>
 
-<!-- PROBLEM -->
-<section class="problem" id="problem">
+<!-- WHY -->
+<section class="problem" id="why">
   <div class="section-inner">
-    <div class="section-tag">The problem</div>
-    <h2 class="section-h2">Feedback doesn't fit in a spreadsheet.</h2>
-    <p class="section-body">Customers, cash, staff, stock, infections: each one builds up over time and changes the rate at which it changes. A row of formulas can describe one step. It can't easily show you what the loop does over years.</p>
+    <div class="section-tag">Why Loop</div>
+    <h2 class="section-h2">A model you can't inspect is a model you can't trust.</h2>
+    <p class="section-body">Models drive decisions about money, health, energy and climate. Yet building one is still hard for the people who understand the problem best, and the finished model is often closed: a result on a screen, with only some of the equations published, or none. You are asked to take it on trust.</p>
+    <p class="section-body">Loop starts from the opposite end. Make building a model simple enough for the person who owns the problem. Then keep the whole model visible, so anyone can open it, follow every number back to its equation and judge it for themselves.</p>
     <ul class="problem-points reveal" style="margin:2.5rem 0">
       <li class="problem-point">
-        <div class="pp-icon">🛢️</div>
+        <div class="pp-icon">✏️</div>
         <div>
-          <div class="pp-title">Things accumulate</div>
-          <p class="pp-body">A stock carries its history with it. Today's backlog is every order that came in minus every order that went out, so the past keeps shaping the present.</p>
+          <div class="pp-title">Simple to build</div>
+          <p class="pp-body">Describe the system in plain language, answer a guided interview, or draw it. No code to write. A first draft takes minutes, and you review it before anything is applied.</p>
         </div>
       </li>
       <li class="problem-point">
-        <div class="pp-icon">🔁</div>
+        <div class="pp-icon">🔍</div>
         <div>
-          <div class="pp-title">Loops push and pull</div>
-          <p class="pp-body">Reinforcing loops drive growth and collapse. Balancing loops hold things steady. Which one is in charge can change part way through, and that is usually where the surprise is.</p>
+          <div class="pp-title">Open to inspect</div>
+          <p class="pp-body">Every equation, link and feedback loop is on view, and Loop explains each variable in plain English. The model is a plain file you own, and the code that runs it is open source.</p>
         </div>
       </li>
       <li class="problem-point">
-        <div class="pp-icon">⏳</div>
+        <div class="pp-icon">📎</div>
         <div>
-          <div class="pp-title">Delays mislead</div>
-          <p class="pp-body">When the effect of a decision arrives months later, people over-correct. Delays are built into Loop, so you can see the overshoot before it happens.</p>
+          <div class="pp-title">Backed by evidence</div>
+          <p class="pp-body">Attach the source of any assumption to the element it supports. Loop flags the loops and links that have nothing behind them, so what is solid and what is a guess is never hidden.</p>
         </div>
       </li>
     </ul>
-    <p class="section-body">And if your question doesn't really involve feedback, Loop will tell you. Its <strong>Loop or Excel?</strong> check reads the model's equations and says whether a spreadsheet would do the job, and why.</p>
   </div>
 </section>
 
-<!-- OPEN WORKFLOW -->
-<section class="how" id="how">
+<!-- SIMPLE TO BUILD -->
+<section class="how" id="simple">
   <div class="section-inner">
-    <div class="section-tag">Open workflow</div>
-    <h2 class="section-h2">Built-in help. Your own tools.</h2>
-    <p class="section-body">Loop can draft a model with you, explain it back to you, and check it. Prefer your own AI assistant? Connect it.</p>
+    <div class="section-tag">Simpler to build</div>
+    <h2 class="section-h2">Start from a sentence, not a blank canvas.</h2>
+    <p class="section-body">Use the help built in, or bring your own AI assistant. Either way, nothing changes until you accept it.</p>
     <div class="open-grid reveal">
       <div class="open-card">
         <span class="open-icon">✏️</span>
-        <h3 class="open-title">Build with Loop</h3>
-        <p class="open-body">Describe the system in plain language and review the draft before anything changes, or let a guided interview build it one question at a time.</p>
+        <h3 class="open-title">Describe it</h3>
+        <p class="open-body">Say what you are modelling in plain language, or let a guided interview ask one question at a time. Loop drafts the stocks, flows and equations and shows you a diff to review.</p>
       </div>
       <div class="open-card">
-        <span class="open-icon">💬</span>
-        <h3 class="open-title">Understand with Loop</h3>
-        <p class="open-body">Ask how a value is calculated or what feeds it. Answers come from the model's own structure, and asking never changes the model.</p>
+        <span class="open-icon">🎨</span>
+        <h3 class="open-title">Draw it, edit it, import it</h3>
+        <p class="open-body">Classic stock-and-flow notation, a spreadsheet view of every variable, and import from Stella and Vensim. All of them work on one shared model, so switch whenever you like.</p>
       </div>
       <div class="open-card">
         <span class="open-icon">🔓</span>
-        <h3 class="open-title">Use your own AI tools</h3>
-        <p class="open-body">Connect an assistant such as Claude through Loop's MCP server to build, run, test and document models. It runs on your own computer over plain model files.</p>
+        <h3 class="open-title">Bring your own AI</h3>
+        <p class="open-body">Connect an assistant such as Claude through Loop's MCP server. It runs on your own computer over plain model files, so no model data is sent anywhere. Loop's checks apply to whatever the AI proposes.</p>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- VISIBLE AND EVIDENCED -->
+<section class="features" id="visible">
+  <div class="section-inner">
+    <div class="section-tag">Visible and evidenced</div>
+    <h2 class="section-h2">Nothing hidden. Everything checkable.</h2>
+    <p class="section-body">Open models are only useful if you can read them and tell whether they are any good. Loop is built around both.</p>
+    <div class="feat-grid reveal">
+      <div class="feat-card primary">
+        <span class="feat-icon">👁️</span>
+        <h3 class="feat-title">See how any number is made</h3>
+        <p class="feat-body">Ask how a variable is calculated and Loop answers from the model's own equations, never from a guess. Asking never changes the model.</p>
+        <div class="feat-detail">"How this works" for any variable<br>Dependency view of everything a part reads<br>Sub-models with a stated boundary<br>Which feedback loop is in charge, and when</div>
+      </div>
+      <div class="feat-card primary">
+        <span class="feat-icon">📎</span>
+        <h3 class="feat-title">Evidence on every element</h3>
+        <p class="feat-body">Record where an assumption came from. Loop shows what is backed and what is not, and flags loops that rest on nothing.</p>
+        <div class="feat-detail">Evidence and assumptions on each element<br>Four verdicts: sound, robust, substantiated, readable<br>A test suite stored with the model<br>Units checked, including whole equations</div>
+      </div>
+      <div class="feat-card primary">
+        <span class="feat-icon">🔁</span>
+        <h3 class="feat-title">Reproducible by design</h3>
+        <p class="feat-body">Runs are seeded and every saved run keeps its own snapshot of the model, so a result can be reproduced after the model has moved on.</p>
+        <div class="feat-detail">Step-size and extreme-condition checks<br>Sensitivity, Monte Carlo and calibration<br>Euler and RK4 integration<br>Every saved run can be replayed</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OPEN SOURCE -->
+<section class="how" id="open-source">
+  <div class="section-inner">
+    <div class="section-tag">Open source</div>
+    <h2 class="section-h2">Open to read, run and host yourself.</h2>
+    <p class="section-body">Loop is free to use, and its source code is public under the MIT licence. You don't have to take our word for what it does. Read the engine, check the equations it evaluates, and run your own copy.</p>
+    <div class="open-grid reveal">
+      <div class="open-card">
+        <span class="open-icon">📖</span>
+        <h3 class="open-title">The engine is readable</h3>
+        <p class="open-body">The simulation engine is plain JavaScript with no framework in it, so the same code runs in the browser, in Node and behind the MCP server. Anyone can audit how a run is computed.</p>
+      </div>
+      <div class="open-card">
+        <span class="open-icon">📄</span>
+        <h3 class="open-title">Your models are plain files</h3>
+        <p class="open-body">Models are JSON and export as XMILE. No lock-in, no proprietary format, and no part of a model that only the vendor can open.</p>
+      </div>
+      <div class="open-card">
+        <span class="open-icon">🏠</span>
+        <h3 class="open-title">Host it yourself</h3>
+        <p class="open-body">The repository includes a deployment guide and the database setup, so a team can run Loop on its own infrastructure. Contributions and issues are welcome.</p>
+      </div>
+    </div>
+    <p class="section-body" style="margin-top:2rem"><a class="btn-primary" href="https://github.com/sparky100/simmodlr-loop">View Loop on GitHub →</a></p>
   </div>
 </section>
 
@@ -108,8 +166,8 @@
 <section class="features" id="features">
   <div class="section-inner">
     <div class="section-tag">Capabilities</div>
-    <h2 class="section-h2">Design. Run. Understand. Share.</h2>
-    <p class="section-body">One model, from the first sketch to the simulator you hand to a client.</p>
+    <h2 class="section-h2">Design and run.</h2>
+    <p class="section-body">One model, from the first sketch to experiments you can compare. Sharing it is covered below.</p>
     <div class="feat-grid reveal">
       <div class="feat-card primary" style="grid-column: 1 / -1;">
         <span class="feat-icon">✏️</span>
@@ -142,25 +200,46 @@
           </div>
         </div>
       </div>
-      <div class="feat-card">
+      <div class="feat-card" style="grid-column: 1 / -1;">
         <span class="feat-icon">▶️</span>
         <h3 class="feat-title">Run — experiments, not just a chart</h3>
         <p class="feat-body">Move the sliders, save scenarios and compare them side by side.</p>
         <div class="feat-detail">Euler and RK4 integration<br>Sensitivity sweeps and two-way grids<br>Monte Carlo with percentile bands<br>Fit to data and calibration</div>
       </div>
-      <div class="feat-card">
-        <span class="feat-icon">🔍</span>
-        <h3 class="feat-title">Understand — which loop is in charge</h3>
-        <p class="feat-body">Loop finds the feedback loops, labels them reinforcing or balancing, and shows which one drove the run, and when.</p>
-        <div class="feat-detail">Loop detection and polarity<br>Loop dominance over the run<br>"How this works" for any variable<br>Ask questions about the model</div>
-      </div>
-      <div class="feat-card">
-        <span class="feat-icon">✅</span>
-        <h3 class="feat-title">Check — evidence you can show</h3>
-        <p class="feat-body">Four separate verdicts instead of one score: is it sound, robust, substantiated and readable?</p>
-        <div class="feat-detail">A test suite stored with the model<br>Step-size and extreme-condition checks<br>Evidence and assumptions on every element<br>Reproduce any saved run</div>
-      </div>
-    </div>
+                </div>
+  </div>
+</section>
+
+<!-- PROBLEM -->
+<section class="problem" id="feedback">
+  <div class="section-inner">
+    <div class="section-tag">Why system dynamics</div>
+    <h2 class="section-h2">Feedback doesn't fit in a spreadsheet.</h2>
+    <p class="section-body">Customers, cash, staff, stock, infections: each one builds up over time and changes the rate at which it changes. A row of formulas can describe one step. It can't easily show you what the loop does over years.</p>
+    <ul class="problem-points reveal" style="margin:2.5rem 0">
+      <li class="problem-point">
+        <div class="pp-icon">🛢️</div>
+        <div>
+          <div class="pp-title">Things accumulate</div>
+          <p class="pp-body">A stock carries its history with it. Today's backlog is every order that came in minus every order that went out, so the past keeps shaping the present.</p>
+        </div>
+      </li>
+      <li class="problem-point">
+        <div class="pp-icon">🔁</div>
+        <div>
+          <div class="pp-title">Loops push and pull</div>
+          <p class="pp-body">Reinforcing loops drive growth and collapse. Balancing loops hold things steady. Which one is in charge can change part way through, and that is usually where the surprise is.</p>
+        </div>
+      </li>
+      <li class="problem-point">
+        <div class="pp-icon">⏳</div>
+        <div>
+          <div class="pp-title">Delays mislead</div>
+          <p class="pp-body">When the effect of a decision arrives months later, people over-correct. Delays are built into Loop, so you can see the overshoot before it happens.</p>
+        </div>
+      </li>
+    </ul>
+    <p class="section-body">And if your question doesn't really involve feedback, Loop will tell you. Its <strong>Loop or Excel?</strong> check reads the model's equations and says whether a spreadsheet would do the job, and why.</p>
   </div>
 </section>
 
@@ -182,7 +261,7 @@
     <div class="complex-proof reveal">
       <div class="shot-step">01 — Design</div>
       <div class="complex-frame loop-canvas-frame">
-        <img src="/loop/images/stock-flow-canvas.png" alt="Loop's Draw canvas showing the SIR model: Susceptible, Infected and Recovered stocks connected by infection_rate and recovery_rate flows" loading="lazy">
+        <img src="/loop/images/stock-flow-canvas.png" alt="Loop's Draw canvas showing the SIR model: Susceptible, Infected and Recovered stocks, the infection_rate and recovery_rate flows, the beta and gamma constants and a total_population auxiliary, with causal links" loading="lazy">
       </div>
       <div class="complex-copy">
         <div class="complex-title">The structure, in classic notation</div>
@@ -192,7 +271,7 @@
     <div class="complex-proof reveal">
       <div class="shot-step">02 — Run</div>
       <div class="complex-frame loop-results-frame">
-        <img src="/loop/images/run-results.png" alt="Loop results chart for the SIR model over 100 weeks: susceptible falls, infected rises to a peak and falls, recovered rises and levels off" loading="lazy">
+        <img src="/loop/images/run-results.png" alt="Loop results for the SIR model over 100 weeks, one chart each: infected rises to a peak of about 3,100 and falls, recovered rises and levels off near 9,500, susceptible falls from 10,000" loading="lazy">
       </div>
       <div class="complex-copy">
         <div class="complex-title">The behaviour that structure produces</div>
@@ -205,14 +284,14 @@
       <div class="shot-item reveal d1">
         <div class="shot-title">Sub-models with a stated boundary</div>
         <div class="shot-frame loop-inspector-frame">
-          <img src="/loop/images/sub-model-inspector.png" alt="A Demand sub-model on the canvas with its inputs, outputs and flow ports listed in the inspector, plus a How it works summary of what it holds, takes in and feeds out" loading="lazy">
+          <img src="/loop/images/sub-model-inspector.png" alt="The Heat Pumps model on the canvas as sub-models (Installers and training, Households and waiting, Public support), with the inspector showing how Installers and training works: what it holds, what it takes in from outside, what it feeds, and that 7 of 17 members are backed by evidence" loading="lazy">
         </div>
         <p class="shot-caption">Group a model into sub-models and declare what each one takes in and feeds out. Loop describes how each part works, warns when something crosses the boundary without a port, and can test a sub-model on its own.</p>
       </div>
       <div class="shot-item reveal d2">
         <div class="shot-title">Follow the dependencies</div>
-        <div class="shot-frame">
-          <img src="/loop/images/dependency-view.png" alt="Dependency view of one sub-model in a large electricity supplier model, with the variables it reads and feeds arranged by sub-model" loading="lazy">
+        <div class="shot-frame" style="aspect-ratio:1 / 1;background:#f1f4f9;">
+          <img style="object-position:top center" src="/loop/images/dependency-view.png" alt="Dependency view of the Households and waiting sub-model in the Heat Pumps model, with the variables it reads on the left and what it feeds on the right, grouped by sub-model" loading="lazy">
         </div>
         <p class="shot-caption">In a large model, pick a sub-model and see everything it reads and everything that reads it, arranged by where it lives. Download it as an image or print it.</p>
       </div>
@@ -251,7 +330,7 @@
         </div>
         <div>
           <p class="complex-body">A ten-year model of heat pump installations: households waiting, installers in training, falling costs and grant spending, with four published policy cases to compare. No account needed.</p>
-          <div class="cta-btns" style="justify-content:flex-start; margin-top:1rem"><a href="https://loop.simmodlr.app/s/4140c41d-f760-4597-815b-3b58f9c8cbbe" class="btn-primary">Try the simulator →</a></div>
+          <div class="cta-btns" style="justify-content:flex-start; margin-top:1rem"><a href="https://loop.simmodlr.app/s/286c79d2-51ed-43f8-8ee0-34a70c154f91" class="btn-primary">Try the simulator →</a></div>
         </div>
       </div>
     </div>
@@ -278,7 +357,7 @@
       <div class="aud-card">
         <h3 class="aud-role">"I want to learn system dynamics properly."</h3>
         <p class="aud-body">Start from a classic template, see the stocks and flows, and watch loop dominance shift during a run. Loop explains each variable from the model itself and doesn't hide how it works.</p>
-        <div class="aud-use">→ No install. No black box.</div>
+        <div class="aud-use">→ No install. No black box. Open source.</div>
       </div>
     </div>
   </div>
@@ -291,14 +370,18 @@
     <h2 class="section-h2">Questions about Loop</h2>
     <div class="faq-list">
       <details class="faq-item">
+        <summary>Is Loop really open source, and is it free?</summary>
+        <p>Yes to both. The code is public on <a href="https://github.com/sparky100/simmodlr-loop">GitHub</a> under the MIT licence, so you can read it, change it and host it yourself. The hosted app at loop.simmodlr.app is free to use.</p>
+      </details>
+      <details class="faq-item">
+        <summary>How do I know the model is right?</summary>
+        <p>Loop doesn't ask you to take it on trust. Every equation is on view, each variable can be explained from the model itself, and assumptions can carry their evidence, with gaps flagged. Checks cover units, step size and extreme conditions, and a model can store its own tests.</p>
+      </details>
+      <details class="faq-item">
         <summary>Do I need to know system dynamics already?</summary>
         <p>No. Describe what you're modelling in plain language and Loop drafts a first version for you to review, or start from one of the templates. The user guide explains stocks, flows and loops as you meet them.</p>
       </details>
-      <details class="faq-item">
-        <summary>Can I bring models from Vensim or Stella?</summary>
-        <p>Yes. Loop imports XMILE files, including arrays of any number of dimensions, and Vensim .mdl files without subscripts. Before the model is created it shows a report of what it changed, what it left out and what needs your review. Models also export as XMILE and JSON.</p>
-      </details>
-      <details class="faq-item">
+<details class="faq-item">
         <summary>Do I have to use the AI features?</summary>
         <p>No. You can build everything by hand on the canvas or in the forms, and the model checks work with no AI configured. The AI features are there to get you started faster and to explain results.</p>
       </details>
@@ -310,11 +393,7 @@
         <summary>Where do my models live?</summary>
         <p>Models are saved to your Loop account and stay private unless you share them. You can invite named viewers or editors, make a model public, or publish it as a simulator. Every run keeps its own snapshot of the model, so history survives later edits.</p>
       </details>
-      <details class="faq-item">
-        <summary>What can't it do yet?</summary>
-        <p>Loop doesn't yet read data from Excel, databases or live sources (data comes in as CSV), there is no live co-editing, and integration is Euler or RK4 only. We'd rather say so than have you find out later.</p>
-      </details>
-    </div>
+</div>
   </div>
 </section>
 
@@ -323,11 +402,12 @@
   <div class="cta-glow"></div>
   <div style="position:relative">
     <div class="section-tag" style="justify-content:center">Get started</div>
-    <h2 class="section-h2">See why it behaves the way it does.</h2>
-    <p class="section-body">Start from a template or a plain-language description.</p>
+    <h2 class="section-h2">See why it behaves the way it does. Check it yourself.</h2>
+    <p class="section-body">Start from a template or a plain-language description. Free to use, and open source.</p>
     <div class="cta-btns">
       <a href="https://loop.simmodlr.app/" class="btn-primary">Open Loop →</a>
-      <a href="https://loop.simmodlr.app/s/4140c41d-f760-4597-815b-3b58f9c8cbbe" class="btn-ghost">Try a published simulator</a>
+      <a href="https://loop.simmodlr.app/s/286c79d2-51ed-43f8-8ee0-34a70c154f91" class="btn-ghost">Try a published simulator</a>
+      <a href="https://github.com/sparky100/simmodlr-loop" class="btn-ghost">Read the source</a>
     </div>
   </div>
 </section>
@@ -342,7 +422,8 @@
       <li><a href="/lens/">Lens</a></li>
       <li><a href="/loop/">Loop</a></li>
       <li><a href="/#apps">All apps</a></li>
-      <li><a href="#">Contact</a></li>
+      <li><a href="https://github.com/sparky100/simmodlr-loop">GitHub</a></li>
+      <li><a href="mailto:support@simmodlr.app?subject=Loop">Contact</a></li>
     </ul>
     <div class="footer-copy">© 2026 simmodlr · simmodlr.app</div>
   </div>
